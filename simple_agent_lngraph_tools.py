@@ -95,7 +95,7 @@ GROUNDING_PROMPT = (
     "- explain the concept clearly,\n"
     "- summarize the relevant chunk,\n"
     "- and cite the source.\n"
-    "\n"
+    "\n" 
     "If the book_fetch text contains equations or symbols, you MUST still summarize it.\n"
     "Do NOT output the chunk verbatim unless quoting a short formula.\n"
 )

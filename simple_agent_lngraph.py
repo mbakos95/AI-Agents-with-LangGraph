@@ -33,7 +33,7 @@ MODEL = ChatOpenAI(
     temperature=0,
     http_client=HTTPX_CLIENT,
 )
-
+ 
 # -----------------------------
 # Graph state
 # -----------------------------

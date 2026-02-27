@@ -87,7 +87,7 @@ def _read_pdf_pages(path: str) -> List[Dict[str, Any]]:
         pages.append({"page": i + 1, "text": txt})
     return pages
 
-
+ 
 def _build_documents() -> (List[Document], Dict[str, Dict[str, Any]]):
     """Create LangChain Documents + a locator sidecar map.
     Returns (docs, locators_map)
