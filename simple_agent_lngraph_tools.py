@@ -99,7 +99,7 @@ GROUNDING_PROMPT = (
     "If the book_fetch text contains equations or symbols, you MUST still summarize it.\n"
     "Do NOT output the chunk verbatim unless quoting a short formula.\n"
 )
-
+ 
 # -----------------------------
 # Tools
 # -----------------------------

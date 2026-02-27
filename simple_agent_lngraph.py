@@ -47,7 +47,7 @@ def bot(state: State):
     """Single-node chatbot that simply calls the LLM with the running messages."""
     # Reuse the MODEL with SSL disabled
     return {"messages": [MODEL.invoke(state["messages"])]}
-
+ 
 # -----------------------------
 # Build and compile the graph
 # -----------------------------

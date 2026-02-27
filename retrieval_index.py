@@ -66,7 +66,7 @@ EMBED_MODEL = os.getenv("EMBED_MODEL", "text-embedding-3-small")
 # Chunking hyperparameters
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", 1200))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", 150))
-
+ 
 
 def _ensure_dirs():
     os.makedirs(INDEX_DIR, exist_ok=True)
